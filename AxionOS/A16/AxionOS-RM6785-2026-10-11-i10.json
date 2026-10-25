@@ -1,0 +1,34 @@
+{
+  "postType": "rom",
+  "name": "AxionAOSP-2.9",
+  "tag": "AxionOS",
+  "stability": "STABLE",
+  "releaseType": "OFFICIAL",
+  "device": "RM6785",
+  "androidVersion": "16",
+  "ruiVersion": 2,
+  "author": "𝙴𝙻𝙾𝙷𝙸𝙼",
+  "buildDate": "2026-10-11",
+  "banner": "https://i.postimg.cc/XX6ZsTs8/Untitled-1-(4)-2x.png",
+  "changelog": [
+    "Switch to Codec2 stack from rosemary",
+    "Re-Tune Powerhints",
+    "Include stock oppo cam by Meow"
+  ],
+  "bugs": [
+    "Native video calling (ViLTE) and Voice over WiFi (VoWiFi)"
+  ],
+  "notes": [
+    "Synced with the latest v2.9 changes"
+  ],
+  "download": {
+    "buildType": "GAPPS | VANILLA",
+    "fileSize": "2.3GB",
+    "url": "https://cdn.axionos.org/#RM6785"
+  },
+  "links": {
+    "sources": "https://github.com/elohim-etz/android_device_realme_RM6785",
+    "screenshots": "https://t.me/AxionOS_android/949",
+    "supportGroup": "https://t.me/RM6785_Discussion"
+  }
+}
