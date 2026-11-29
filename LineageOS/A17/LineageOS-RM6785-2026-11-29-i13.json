@@ -1,0 +1,46 @@
+{
+  "postType": "rom",
+  "name": "LineageOS 24.0",
+  "tag": "LineageOS",
+  "stability": "STABLE",
+  "releaseType": "UNOFFICIAL",
+  "device": "RM6785",
+  "androidVersion": "17",
+  "ruiVersion": 2,
+  "author": "𝙴𝙻𝙾𝙷𝙸𝙼",
+  "buildDate": "2026-11-29",
+  "banner": "https://i.postimg.cc/9fDKQqkj/hero.webp",
+  "changelog": [
+    "Switched to 4.19 kernel",
+    "Implement torch light strength control",
+    "Switched to OSS Wi-Fi HAL",
+    "Fixed Voice over WiFi (VoWiFi)",
+    "Fixed Native video calling (ViLTE)",
+    "Fixed 4G+ (Carrier aggregation)",
+    "Switched to AIDL fingerprint HAL",
+    "Switched to source built DTBO",
+    "Switched to NCM USB tethering",
+    "Switched to FBE v2 with metadata encryption",
+    "Update LMK props for better ram management",
+    "Disable blur on app launch"
+  ],
+  "bugs": [
+    "You tell me"
+  ],
+  "notes": [
+    "EROFS Build",
+    "Do not flash any other kernel",
+    "Thanks to @kardebayan for recent tree improvements"
+  ],
+  "download": {
+    "buildType": "GAPPS | VANILLA | MICROG",
+    "fileSize": "1.6GB | 1.5GB | 1.6GB",
+    "url": "https://sourceforge.net/projects/elohim-projects/files/ROMS/LineageOS/"
+  },
+  "links": {
+    "donate": "https://t.me/RM6785_Projects/1000",
+    "screenshots": "https://t.me/rm6785dumppAss/1225",
+    "sources": "https://github.com/realme-mt6785-devs",
+    "supportGroup": "https://t.me/RM6785_Discussion"
+  }
+}
